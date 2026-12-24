@@ -18,7 +18,7 @@ jobs:
     outputs:
       formulas: ${{ steps.set.outputs.formulas }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
 
@@ -52,7 +52,7 @@ jobs:
         formula: ${{ fromJson(needs.determine-formulas.outputs.formulas) }}
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - name: Set up Homebrew
         uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
