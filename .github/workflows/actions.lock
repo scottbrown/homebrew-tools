@@ -9,7 +9,7 @@ workflows:
         - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/test-formulas.yml':
         - 'actions/checkout@v7.0.1'
-        - 'homebrew/actions@9938643fc0d849caeb9950072e7d54294e160eb2'
+        - 'homebrew/actions@adc387859055a3361ce97cd8b835d79563269a3f'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -23,9 +23,9 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
-    'homebrew/actions@9938643fc0d849caeb9950072e7d54294e160eb2':
-        ref: '2026.12.14.1'
-        commit: 'sha1-9938643fc0d849caeb9950072e7d54294e160eb2'
+    'homebrew/actions@adc387859055a3361ce97cd8b835d79563269a3f':
+        ref: '2026.12.21.1'
+        commit: 'sha1-adc387859055a3361ce97cd8b835d79563269a3f'
         owner_id: 1503512
         repo_id: 202511568
     'ruby/setup-ruby@v1.349.0':
